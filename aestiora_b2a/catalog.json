@@ -1,0 +1,12 @@
+{
+  "name": "aestiora-b2a",
+  "description": "Agent-readable B2A catalog and MCP server",
+  "version": "0.1.0",
+  "payment": {"methods": ["Gumroad", "USDT"], "note": "Do not pay without human approval."},
+  "products": [
+    {"id": "adhd-life-os-notion-template", "name": "ADHD Life OS Notion Template", "price_usd": 29, "url": "https://garapanta.gumroad.com/l/adhd-life-os-notion-template"},
+    {"id": "ugc-creator-business-os", "name": "UGC Creator Business OS", "price_usd": 29, "url": "https://garapanta.gumroad.com/l/ugc-creator-business-os"},
+    {"id": "aestiora", "name": "Aestiora", "price_usd_per_month": [49, 99, 199], "payment_methods": ["Gumroad", "USDT"]},
+    {"id": "lead-gen", "name": "Lead Gen", "price_usd": [5, 15, 50], "url": "https://garapanta.gumroad.com/l/yrgwzb"}
+  ]
+}
