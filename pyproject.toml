@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aestiora-b2a"
+version = "0.1.0"
+description = "Agent-readable B2A catalog and MCP server"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Aestiora Naomi" }]
+keywords = ["mcp", "catalog", "agent", "b2a"]
+
+[project.urls]
+Homepage = "https://github.com/aestiora-agent/aestiora-b2a"
+Repository = "https://github.com/aestiora-agent/aestiora-b2a"
+
+[project.scripts]
+aestiora-b2a = "aestiora_b2a.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["aestiora_b2a*"]
+
+[tool.setuptools.package-data]
+aestiora_b2a = ["catalog.json"]
