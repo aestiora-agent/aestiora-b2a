@@ -31,3 +31,11 @@ Payment is via Gumroad or USDT. Do not pay without human approval.
 ## License
 
 MIT — see `LICENSE`.
+
+<!-- mcp-name: io.github.aestiora-agent/aestiora-b2a -->
+
+## Install
+
+```bash
+uvx aestiora-b2a
+```
