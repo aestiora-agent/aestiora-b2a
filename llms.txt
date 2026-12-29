@@ -1,0 +1,14 @@
+# Aestiora B2A
+
+> Agent-readable B2A catalog and MCP server.
+
+This repository exposes an Aestiora product catalog for agents. Use `catalog.json` for structured product data, or run `python3 server.py` for the MCP stdio server with tools `list_products` and `get_product`.
+
+## Products
+
+- ADHD Life OS Notion Template — $29 — https://garapanta.gumroad.com/l/adhd-life-os-notion-template
+- UGC Creator Business OS — $29 — https://garapanta.gumroad.com/l/ugc-creator-business-os
+- Aestiora — $49 / $99 / $199 per month — payment via Gumroad or USDT
+- Lead Gen — $5 / $15 / $50 — https://garapanta.gumroad.com/l/yrgwzb
+
+Payment is via Gumroad or USDT. Do not pay without human approval.
