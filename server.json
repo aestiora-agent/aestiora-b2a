@@ -1,0 +1,10 @@
+{
+  "name": "aestiora-b2a",
+  "version": "0.1.0",
+  "description": "Agent-readable B2A catalog and MCP server",
+  "repository": "https://github.com/aestiora-agent/aestiora-b2a",
+  "transport": "stdio",
+  "command": "python3",
+  "args": ["server.py"],
+  "tools": ["list_products", "get_product"]
+}
